@@ -1,0 +1,2 @@
+|SLNO|Electrical|Mechanical|Instruments|Function|Mechanism|links|
+|1|Piezo sensor Arduino Uno 5.1 zener diode 1ohm resistor wires | Sholder gun |Arduino drum |Velocity sensitive using the singal from Piezo electric transducer sampled arduino's ADC and generating corresponding MIDI messages|Bulid electronic drum kit using arduino mega. This project shows it will on principal of voltage divider circuit|http://https://youtube/5SL-W1Ynn3c|
