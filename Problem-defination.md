@@ -1,0 +1,1 @@
+To design a semi-automatic machine (xylophone) which should be able to play multiple tunes. The weight of the machine should not exceed 1kg and the cost of the xylophone should be less than Rs.5,000/-. The dimensions should not exceed 2ftx2ftx2ft. Machine should play the instrument depending on the presence of a user and should indicate after the music has been played.
