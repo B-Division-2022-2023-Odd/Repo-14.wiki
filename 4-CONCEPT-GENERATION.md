@@ -1,0 +1,23 @@
+# 4.1 ESTABLISHING FUNCTIONS
+|SN NO|FUNCTIONS FROM DESIGNER PERSPECTIVE|
+|-----|-----------------------------------|
+|1|Functions from Designer perspective
+2|Turn on xylophone
+3|Turn off Xylophone
+4|Hold the mallets
+5|Play the mallets
+6|Start playing music
+7|Stop playing music
+8|Display the tune selected
+9|Play according to the tune selected
+10|Incorporating RGB led's on the keypad
+11|Turning on RGB lights
+12|Turning off RGB lights
+
+ # 4.2 ESTABLISHING  THE FUNCTION TREE
+
+![image](https://user-images.githubusercontent.com/119599221/209852658-a92395ad-28b1-4569-80d7-ac5e11d67ab3.png)
+
+# 4.3 Morphological chart
+
+![Screenshot (9)](https://user-images.githubusercontent.com/119599221/209854909-9ddf9de2-f4fd-41af-9391-9ec23163feef.png)
