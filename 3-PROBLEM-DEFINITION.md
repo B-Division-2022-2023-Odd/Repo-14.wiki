@@ -19,3 +19,6 @@
 14 | Any desire's about the appearance of the machine? | It should be easy to maintain and must be aesthetic | yes |   |   |  
 15 | What instrument music do you want the machine to play? | Xylophone | yes |   |   |  
 
+# 3.2 Basic survey requie
+|SN|OBJECTIVE|
+|--|---------|
