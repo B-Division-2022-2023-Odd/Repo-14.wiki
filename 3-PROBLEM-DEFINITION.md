@@ -1,6 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 
 # 3.1 Question and Answers
   | Questions | Answers | Objective | Function | Constraint |  
@@ -21,6 +19,3 @@
 14 | Any desire's about the appearance of the machine? | It should be easy to maintain and must be aesthetic | yes |   |   |  
 15 | What instrument music do you want the machine to play? | Xylophone | yes |   |   |  
 
-<!--EndFragment-->
-</body>
-</html>
