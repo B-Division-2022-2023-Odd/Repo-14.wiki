@@ -19,6 +19,37 @@
 14 | Any desire's about the appearance of the machine? | It should be easy to maintain and must be aesthetic | yes |   |   |  
 15 | What instrument music do you want the machine to play? | Xylophone | yes |   |   |  
 
-# 3.2 Basic survey requie
+# 3.2 Identifying Client's Objective
 |SN|OBJECTIVE|
 |--|---------|
+|1|The machine should be semi-automatic|
+|2|Machine should be portable|
+|3|Machine should be easy to use|
+|4|Machine should be light weight|
+
+PROBLEM DEFINATION VERSION 1.1:
+
+the machine should be semi-automatic,safe for kids, userfriendly, portable and play in the presence of user.
+
+# 3.3 Identifying Client's Constraints
+|SL NO|CONSTRAINTS|
+|-----|-----------|
+|1|The budget of the model should be less than 5000/-inr|
+|2|The machine should be 2ft*2ft*2ft in dimensions|
+|3|The machine should weigh less than 1 kg|
+|4|The machine should run for atleast 3 hours|
+
+PROBLEM DEFINITION VERSION 1.2
+
+The machine should be semi-automatic. The machine should cost less than 5000/-inr and should be in 2ft2ft2ft in dimension,the machine should run for atleast 3 hour, and not weigh more than 1 kg
+
+#3.4 ESTABLISHING FUNCTIONS
+|SL NO|FUNCTIONS|
+|-----|---------|
+|1|the machine should be semi automatic|
+|2|Alert when the battery is low|
+|3|The machine should display the tune played|
+
+PROBLEM DIFINITION VERSION 1.3
+
+the machine should be semi-automatic,safe for kids, userfriendly, portable and play in the presence of user.The machine should be semi-automatic. The machine should cost less than 5000/-inr and should be in 2ft2ft2ft in dimension,the machine should run for atleast 3 hour, and not weigh more than 1 kg
