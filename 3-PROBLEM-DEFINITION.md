@@ -2,6 +2,7 @@
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
+# 3.1 Question and Answers
   | Questions | Answers | Objective | Function | Constraint |  
 -- | -- | -- | -- | -- | -- | --
 1 | What should be the size of the machine? | 2ft x 2ft x 2ft |   |   | yes |  
