@@ -23,12 +23,12 @@
 ![Screenshot (9)](https://user-images.githubusercontent.com/119599221/209854909-9ddf9de2-f4fd-41af-9391-9ec23163feef.png)
 
 # 4.4 CONCEPT GENERATION
- 4.4.1 CONCEPT 1:
+ 4.4.1 Design 1:
 ![WhatsApp Image 2023-01-12 at 22 19 27](https://user-images.githubusercontent.com/119600139/212129419-dd196917-ca82-4ba7-b106-b4e35611f99a.jpg)
 
-4.4.2 CONCEPT 2:
+4.4.2 Design 2:
 ![WhatsApp Image 2023-01-12 at 22 19 41](https://user-images.githubusercontent.com/119600139/212129949-953330e2-97d6-44a6-b2be-00198d23f085.jpg)
-4.4.3 CONCEPT 3:
+4.4.3 Design 3:
 ![WhatsApp Image 2023-01-15 at 22 13 29](https://user-images.githubusercontent.com/119599221/212554241-0f5df41f-4623-46a3-9593-3c99ffa72995.jpg)
 
 
