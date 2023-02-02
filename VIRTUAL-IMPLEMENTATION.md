@@ -16,6 +16,8 @@
 
 ![WhatsApp Image 2023-02-02 at 11 13 56](https://user-images.githubusercontent.com/119599221/216248326-f8fd636e-f7bb-4e0e-b2f6-eb13f3f88492.jpg)
 ## flow chart of each subsystem
+![WhatsApp Image 2023-02-02 at 11 13 56](https://user-images.githubusercontent.com/119599221/216249247-4a4b21e1-1fc5-487b-91ce-3441f6bffeab.jpg)
+
 ![WhatsApp Image 2023-02-02 at 11 48 20](https://user-images.githubusercontent.com/119599221/216248716-0ddedf00-1755-40e2-b621-b27f8cb5284a.jpg)
 
 ## circuit diagram of each subsystem
