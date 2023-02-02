@@ -9,3 +9,6 @@
 ##3.sub system 3d model
 ![Screenshot_20230131_221728](https://user-images.githubusercontent.com/119599221/215833016-ac605b2b-a550-44f2-ba17-38132e6c9751.png)
 
+##4.sub system 3d model
+
+![Screenshot_20230202_114009](https://user-images.githubusercontent.com/119599221/216245976-60ee6075-9bcd-46d4-a290-954c8f8a039b.png)
