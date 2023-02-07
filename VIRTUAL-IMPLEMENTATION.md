@@ -1,7 +1,8 @@
 3D models of each sub system
 
 ##1.Sub system 3D model
-![Screenshot_20230131_083756](https://user-images.githubusercontent.com/119599221/215655185-7a470e1f-4b43-41aa-968d-4e95117a1d7e.png)
+![Screenshot 2023-02-07 200433](https://user-images.githubusercontent.com/119599221/217274672-7a6ba903-2301-47b1-89ce-e7c24c895769.png)
+
 
 
 ##2.sub system 3d model
