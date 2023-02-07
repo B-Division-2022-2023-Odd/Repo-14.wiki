@@ -14,6 +14,11 @@
 ##4.sub system 3d model
 
 ![Screenshot_20230202_114009](https://user-images.githubusercontent.com/119599221/216245976-60ee6075-9bcd-46d4-a290-954c8f8a039b.png)
+##5.sub system 3d model
+![Screenshot 2023-02-07 202756](https://user-images.githubusercontent.com/119599221/217280796-f73abffb-dedd-4d86-9901-b1be20aa2608.png)
+
+
+
 ## flow char of each subsystem
 
 ![WhatsApp Image 2023-02-02 at 11 13 56](https://user-images.githubusercontent.com/119599221/216248326-f8fd636e-f7bb-4e0e-b2f6-eb13f3f88492.jpg)
