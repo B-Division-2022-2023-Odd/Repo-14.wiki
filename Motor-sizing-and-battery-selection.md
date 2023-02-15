@@ -1,4 +1,4 @@
-For smaller servo motor (top)
+For top servo motor (vertical movement)
 
 Mallet mass = 9g (0.009 kg)
 
@@ -16,3 +16,7 @@ Tmax = T * FOS
      = 0.22935
 
 Servo motor required is Tower Pro SG-90.
+
+--------------
+
+For bottom servo motor(horizontal movement) - 
