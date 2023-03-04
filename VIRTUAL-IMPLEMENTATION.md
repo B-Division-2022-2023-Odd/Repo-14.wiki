@@ -23,7 +23,8 @@
 
 ## flow chart of each subsystem
 ![WhatsApp Image 2023-03-04 at 11 42 15 AM (1)](https://user-images.githubusercontent.com/119719836/222879859-eefe1a05-c18f-4aab-aeb0-176e19c89698.jpeg)
-
+## circuit diagram
+![WhatsApp Image 2023-03-04 at 12 32 26 PM (1)](https://user-images.githubusercontent.com/119719836/222881629-fed4d03c-7141-4e17-8ef4-fb0353dfbd6a.jpeg)
 
 ## Bill of material
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
