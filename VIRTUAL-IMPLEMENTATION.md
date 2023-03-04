@@ -1,34 +1,29 @@
 3D models of each sub system
 
 ##1.Sub system 3D model
-![Screenshot 2023-02-07 200433](https://user-images.githubusercontent.com/119599221/217274672-7a6ba903-2301-47b1-89ce-e7c24c895769.png)
+![WhatsApp Image 2023-03-04 at 11 42 16 AM](https://user-images.githubusercontent.com/119719836/222879516-991ec7da-d9d1-4b54-b5a8-d46e13ffa7ea.jpeg)
 
 
 
 ##2.sub system 3d model
-![Screenshot 2023-02-07 202044](https://user-images.githubusercontent.com/119599221/217278892-b7d9deaf-dcef-44c7-97a5-11faf40dcac6.png)
+![WhatsApp Image 2023-03-04 at 11 42 17 AM](https://user-images.githubusercontent.com/119719836/222879578-4d987b46-b393-42fe-9bf7-c866aa329b71.jpeg)
 
 ##3.sub system 3d model
 ![Screenshot_20230131_221728](https://user-images.githubusercontent.com/119599221/215833016-ac605b2b-a550-44f2-ba17-38132e6c9751.png)
 
 ##4.sub system 3d model
 
-![Screenshot_20230202_114009](https://user-images.githubusercontent.com/119599221/216245976-60ee6075-9bcd-46d4-a290-954c8f8a039b.png)
+![WhatsApp Image 2023-03-04 at 11 42 16 AM (1)](https://user-images.githubusercontent.com/119719836/222879661-65b045c5-a08e-46f3-805a-6d1e08702ba5.jpeg)
+
 ##5.sub system 3d model
-![Screenshot 2023-02-07 202756](https://user-images.githubusercontent.com/119599221/217280796-f73abffb-dedd-4d86-9901-b1be20aa2608.png)
-
-
+![final 3d](https://user-images.githubusercontent.com/119719836/222878508-11c54848-db72-47e0-a5d5-c62d3e1bcb0f.jpeg)
 
 ## flow char of each subsystem
+![WhatsApp Image 2023-03-04 at 11 42 15 AM](https://user-images.githubusercontent.com/119719836/222879757-8896f59f-a53d-4f44-b70a-5b0b6ed61770.jpeg)
 
-![WhatsApp Image 2023-02-02 at 11 13 56](https://user-images.githubusercontent.com/119599221/216248326-f8fd636e-f7bb-4e0e-b2f6-eb13f3f88492.jpg)
 ## flow chart of each subsystem
-![WhatsApp Image 2023-02-02 at 11 13 56](https://user-images.githubusercontent.com/119599221/216249247-4a4b21e1-1fc5-487b-91ce-3441f6bffeab.jpg)
+![WhatsApp Image 2023-03-04 at 11 42 15 AM (1)](https://user-images.githubusercontent.com/119719836/222879859-eefe1a05-c18f-4aab-aeb0-176e19c89698.jpeg)
 
-![WhatsApp Image 2023-02-02 at 11 48 20](https://user-images.githubusercontent.com/119599221/216248716-0ddedf00-1755-40e2-b621-b27f8cb5284a.jpg)
-
-## circuit diagram of each subsystem
-![WhatsApp Image 2023-02-02 at 11 49 59](https://user-images.githubusercontent.com/119599221/216249024-7e0391b4-bbaf-49e6-90a6-b20fbd0f1aee.jpg)
 
 ## Bill of material
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
