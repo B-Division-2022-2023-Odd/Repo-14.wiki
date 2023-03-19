@@ -27,12 +27,10 @@
 ![WhatsApp Image 2023-03-04 at 12 32 26 PM (1)](https://user-images.githubusercontent.com/119719836/222881629-fed4d03c-7141-4e17-8ef4-fb0353dfbd6a.jpeg)
 
 ## Bill of material
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:w="urn:schemas-microsoft-com:office:word"
-xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40">
 
 <head>
+![Screenshot 2023-03-19 121436](https://user-images.githubusercontent.com/119600139/226158847-291b2b78-f8b9-424b-903d-cc5108cbc0c4.png)
+
 
 <meta name=ProgId content=Word.Document>
 <meta name=Generator content="Microsoft Word 15">
